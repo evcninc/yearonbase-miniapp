@@ -1,0 +1,1 @@
+{"dependencies":{"@farcaster/miniapp-sdk":"^0.4.0"},"devDependencies":{"typescript":"^7.1.2","vite":"^8.4.4"},"name":"yearonbase-miniapp","private":true,"scripts":{"build":"tsc --noEmit && vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
